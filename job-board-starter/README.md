@@ -65,6 +65,3 @@ The store also runs its changes one at a time. Two quick clicks, or two requests
 - Move to SQLite once there are many users or many writes.
 - Browser tests for the page itself. The page logic is small, and it is only checked by hand so far.
 
-### Use of AI tools
-
-Claude Code (an AI coding assistant) wrote the saved-jobs code, tests and this section. I reviewed it, ran the app and the tests, and checked each part of the brief.
